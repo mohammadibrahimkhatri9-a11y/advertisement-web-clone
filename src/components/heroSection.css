@@ -1,0 +1,60 @@
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    padding: 20px;
+}
+
+.hero-sec-left{
+    width: 50%;
+    padding: 60px;
+    margin-top: 30px;
+}
+
+.hero-sec-right{
+    width: 50%;
+}
+
+
+
+.tag-heading{
+    color: #df0404;
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.heading-paga{
+    color: white;
+    font-weight: 600;
+    font-size: larger;
+    margin-top: 2rem;
+}
+
+.hero-btns{
+    display: flex;
+}
+
+.tel-btn{
+    background-color: #df0404;
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: larger;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.wa-btn{
+    background-color: #25d366;
+     text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: large;
+    padding-left: 40px;
+    padding-right: 40px;
+}

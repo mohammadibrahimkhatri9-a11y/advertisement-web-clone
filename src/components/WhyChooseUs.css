@@ -1,0 +1,50 @@
+.WhyChooseUs-section {
+  text-align: center;
+  padding: 2rem;
+}
+
+.WhyChooseUs-section h1 {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.WhyChooseUs-section h3 {
+  color: #dc2626;
+  font-weight: 800;
+  font-size: x-large;
+  padding: 1rem;
+}
+
+.why-cards {
+  display: flex;
+  flex-direction: row;
+  gap: 0.1rem;
+  justify-content: center;
+  align-content: center;
+}
+
+.why-card {
+  padding: 1rem;
+  width: auto;
+  height: auto;
+}
+
+.why-card span {
+  padding: 1rem;
+  background-color: #dc2626;
+  font-size: larger;
+  font-weight: bolder;
+  border-radius: 50%;
+  margin-bottom: 2rem;
+}
+
+.why-card h5 {
+  padding: 2rem;
+  /* background-color: #dc2626; */
+  font-size: larger;
+  font-weight: 400;
+  border-radius: 50%;
+  margin-bottom: 2rem;
+  color: white;
+}

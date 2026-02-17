@@ -1,0 +1,76 @@
+.mainDiv{
+        align-items: center;
+    justify-items: center;
+    position: relative;
+}
+
+.GMBSEO-section{
+    padding: 30px;
+    border: 0.1rem solid #dc262662;
+    height: max-content;
+    width: 95%;
+    margin: 0;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #111827;
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+
+    
+}
+
+.GMBSEO-section h1 {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 1.7rem;
+  word-spacing: 10px;
+  padding: 10px;
+}
+
+
+.seo-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.seo-card{
+    width: 23%;
+    /* border: #dc2626 solid 1px; */
+    border-radius: 1.5rem;
+    padding: 10px;
+    display: flex;
+    gap: 1rem;
+}
+
+.seo-icon {
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.seo-icon span{
+    padding: 15px;
+    border: solid 1px #2e2030;
+    border-radius: 50%;
+    background-color: #251a27;
+    color: red;
+}
+
+.seo-detail{
+    text-align: left;
+    padding: 10px;
+}
+
+.seo-detail h3{
+    color: white;
+    font-size: larger;
+
+}
+
+.seo-detail p{
+    color: rgb(203, 203, 203);
+    font-size: 0.85rem;
+    font-weight: 300;
+}

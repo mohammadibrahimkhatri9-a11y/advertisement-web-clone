@@ -1,0 +1,48 @@
+.services-section{
+    text-align: center;
+    align-items: center;
+    /* color: #dc2626; */
+    margin-bottom: 50px;
+}
+
+.services-heading{
+    color: #dc2626;
+    font-weight: 700;
+    font-size: 3rem;
+    word-spacing: 10px;
+    padding: 10px;
+    letter-spacing: 5px;
+}
+
+.services-subheading{
+    color: #9ca398;
+    /* font-weight: 00; */
+    font-size: 1.2rem;
+    word-spacing: 5px;
+    padding: 10px;
+}
+
+.services-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    gap: 10px;
+}
+
+.service-card{
+    padding: 30px;
+    border: 0.1rem solid #dc262662;
+    height: max-content;
+    width: 30rem;
+    margin: 0;
+    border-radius: 20px;
+    text-align: left;
+    background-color: #111827;
+}
+
+.card-text{
+    color: rgb(226, 226, 226);
+    font-size: medium;
+}

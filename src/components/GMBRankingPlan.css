@@ -1,0 +1,90 @@
+/* .GMBRankingPlan{
+
+} */
+
+.GMBRankingPlan-header {
+  padding: auto;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.GMBRankingPlan-header h1 {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 2.5rem;
+  word-spacing: 10px;
+  padding: 10px;
+  letter-spacing: 5px;
+}
+
+.GMBRankingPlan-header h4 {
+  color: #dc2626;
+  font-weight: 900;
+  font-size: 1rem;
+  word-spacing: 5px;
+  line-height: 150%;
+  /* padding: 10px; */
+}
+
+.GMBRankingPlan-header span {
+  color: gray;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+
+.GMBRankingPlan-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    gap: 2rem;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+}
+
+.plan-card{
+    border: #dc2626 1px solid;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: #111827;
+    width: 30%;
+    /* width: auto; */
+}
+
+.card-heading{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    /* width: 75%; */
+    gap: 25px;
+    margin-bottom: 10px;
+}
+
+.icon{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #dc2626;
+}
+
+.card-heading h2{
+    color: white;
+    font-size: 1.7rem;
+    font-weight: 900;
+}
+
+.plan-card h4{
+   color: #dc2626;
+    font-size: 1.2rem;
+    font-weight: 400; 
+    padding: 7px;
+}
+
+.plan-card p{
+   color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 400; 
+    padding: 7px;
+}

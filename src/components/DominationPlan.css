@@ -1,0 +1,115 @@
+.DominationPlan-section {
+  padding: auto;
+  align-items: center;
+  justify-items: center;
+}
+
+.DominationPlan-header {
+  text-align: center;
+}
+
+.DominationPlan-header h1 {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 2.9rem;
+  word-spacing: 10px;
+  padding: 10px;
+}
+
+.DominationPlan-header h4 {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 1.3rem;
+  /* word-spacing: 10px; */
+  padding: 5px;
+}
+
+.Deliverables {
+  width: 85%;
+  border: 1px #dc2626 solid;
+  border-radius: 2rem;
+  background-color: #111827;
+  align-items: center;
+  justify-items: center;
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.cards{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+
+.Deliverables h2{
+    color: white;
+  padding: 15px;
+
+}
+
+.deliverable{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    width: 25rem;
+    height: min-content;
+    /* border: #dc2626 1px solid; */
+    padding: 1.5rem;
+    border-radius: 2rem;
+
+}
+
+.deliverable span{
+  font-size: 2rem;
+  font-weight: 900;
+  color: #dc2626;
+}
+
+.deliverable p{
+  font-weight: 400;
+  font-size: large;
+  color: aliceblue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: left;
+}
+
+.deliverable:hover{
+  transition: 0.5s;
+  transform: scale(1.05);
+}
+
+
+.getQuote-section{
+  border-top: 2px solid #212a3e;
+  width: 90%;
+  padding: 2rem;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+  align-items: center;
+  padding-top: 3rem;
+  gap: 2rem;
+}
+
+.wa-Quote-btn{
+  padding: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  justify-items: center;
+  align-content: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 3rem;
+  background-color: #25d366;
+  margin-top: 2rem;
+  /* margin-bottom: 16rem; */
+  margin-left: 38%;
+}
+
+.getQuote-section p{
+  color: white;
+  padding-top: 2rem;
+}
